@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>你的 2026 年，夠理想嗎？｜四個診間學習單</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#185347;--brick:#a23c22;--ink:#182f45;--muted:#485d60;--paper:#fffcf3;--rule:#a9b7aa}
+body{margin:0;background:#f1ecde;color:var(--ink);font:17px/1.65 "PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+header,main,.actions{max-width:950px;margin:auto}
+header,.actions{padding:20px 24px}
+header>div,nav,.actions,.heading,.masthead,footer,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header>div,.heading,.masthead,footer{justify-content:space-between}
+a{color:var(--green);font-weight:700;text-underline-offset:4px}
+a,button{touch-action:manipulation}
+button,nav a{font:inherit;background:var(--green);color:#fff;padding:9px 16px;border:1px solid var(--green);border-radius:8px;cursor:pointer;text-decoration:none;text-align:center}
+nav{margin-top:16px}nav a{flex:1;white-space:nowrap}
+button.alt{background:transparent;color:var(--green)}
+button:hover,nav a:hover{filter:brightness(1.15)}
+:focus-visible{outline:3px solid #c96918;outline-offset:3px}
+header p,.sub,footer,.hint,.card{font-size:.9em;color:var(--muted)}
+main{padding:0 12px}
+.page{padding:32px 44px;background:var(--paper);margin-bottom:22px;border:1px solid #d6d3bc;border-radius:12px}
+.masthead,footer{color:var(--green);font-size:.85em;font-weight:700;letter-spacing:.06em}
+h1,h2,p{margin:0}
+h1{margin:8px 0;font-size:clamp(1.65rem,4.5vw,2.45rem);line-height:1.25;letter-spacing:.01em;color:var(--green)}
+h2{font-size:clamp(1.25rem,3.4vw,1.55rem);line-height:1.35}
+h2 span{font-family:Georgia,serif;color:var(--brick);font-size:1.2em;margin-right:.45em}
+section{border-top:2px solid var(--green);padding:20px 0 9px;margin-top:24px;scroll-margin:12px}
+.card{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.card input{width:4em;text-align:center;margin:0;padding:5px}
+.lead{margin:12px 0 8px;font-weight:700;font-size:1.06em}
+.lead strong,.extra{color:var(--brick);font-size:.9em;font-weight:700;margin-right:.6em}
+.extra{margin:16px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.grid>*{min-width:0}
+label{display:block;font-weight:600}
+label small{display:block;font-weight:400;font-size:.9em;color:var(--muted)}
+textarea,input:not([type=radio]){font:inherit;font-weight:400;color:var(--ink);background:#fffef9;border:1px solid var(--rule);border-radius:6px;padding:8px 10px;display:block;max-width:100%;min-width:0}
+textarea{width:100%;margin:5px 0 0;line-height:1.5;resize:vertical;min-height:3.1em}
+input:not([type=radio]){width:100%;margin-top:5px}
+.card input:not([type=radio]){width:4em;margin:0;padding:4px}
+label+label:not(.grid>label,.row>label),.follow{margin-top:10px}
+fieldset{padding:0;margin:12px 0 0;border:0;min-width:0}
+legend{font-weight:600;padding:0}
+.row{gap:7px;margin-top:4px}
+.row label{display:flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;font-weight:400;border:1px solid var(--rule);padding:7px 10px;border-radius:6px}
+input[type=radio]{width:18px;height:18px;accent-color:var(--green);margin:0}
+.row label:has(input:checked){background:#dceadf;border-color:var(--green)}
+footer{padding-top:14px;margin-top:16px;border-top:1px solid var(--rule)}
+.actions{padding-top:0;padding-bottom:36px}
+.actions p{flex-basis:100%;font-size:.92em}
+.printline,.printonly{display:none}
+@media screen and (max-width:650px){
+ body{font-size:16px}header,.actions{padding:16px}main{padding:0 8px}.page{padding:20px 15px}
+ .grid{grid-template-columns:1fr;gap:10px}nav a{flex-basis:44%;padding:8px 4px}header>div button{padding:7px 8px}
+ .masthead,footer{font-size:.76em;letter-spacing:0}.heading{gap:6px}.row label{min-height:44px}
+}
+@page{size:A4 portrait;margin:12mm 15mm}
+@media print{
+ body{background:white;color:#142a3a;font-size:11pt;line-height:1.42}
+ header,.actions,.screen,textarea,input:not([type=radio]),.card input:not([type=radio]){display:none!important}
+ main,.page{margin:0;padding:0;border:0;max-width:none;background:white}
+ .page{min-height:268mm;display:flex;flex-direction:column}
+ .page+.page{break-before:page}
+ .masthead,footer{font-size:9.5pt}h1{font-size:21pt;margin:2mm 0}h2{font-size:15pt}
+ .heading{flex-wrap:nowrap}.printonly{display:inline}.card{font-size:10pt}
+ .card:after{content:"";width:14mm;border-bottom:1px solid #596861;height:5mm}
+ section{padding:3mm 0 2mm;margin-top:4mm;break-inside:avoid}
+ .lead{margin:2mm 0;font-size:11.5pt}.extra{margin:3mm 0 1.5mm}
+ .grid{gap:2mm 7mm;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .printline{display:block;min-height:10mm;border-bottom:1px solid #81918a}
+ .long .printline{min-height:17mm;position:relative}
+ .long .printline:before{content:"";display:block;height:8mm;border-bottom:1px dotted #adb6b2}
+ .follow,label+label:not(.grid>label,.row>label),fieldset{margin-top:2.5mm}
+ .row{gap:5mm;margin-top:1mm}.row label{border:0;padding:0;background:white!important}
+ input[type=radio]{display:none}.row label:before{content:"○";font-size:12pt}
+ footer{margin-top:auto;padding-top:2mm}label small,.sub,.hint{font-size:10pt}
+}
+</style>
+</head>
+<body>
+<header>
+ <div><a href="index.html">← 回到人生答案之書</a><button type="button" id="print">列印空白學習單</button></div>
+ <nav aria-label="前往診間"><a href="#room1">01　年度回顧</a><a href="#room2">02　斷捨離</a><a href="#room3">03　情緒與關係</a><a href="#room4">04　生活實驗</a></nav>
+ <p class="follow" id="privacy" role="status">答案只留在這個分頁，不會送出。離開前可在頁尾下載文字檔。列印一律是空白學習單。</p>
+</header>
+<main>
+<div class="page">
+ <div class="masthead"><span>酷酷讀書會　／　理想生活實驗室</span><span>2026 → 2027</span></div>
+ <h1>你的 2026 年，夠理想嗎？</h1>
+ <p class="sub">從現在的診間開始。每一站先做「現場練習」，其餘留到回家慢慢寫。抽到喜歡的卡，可以記下卡號。</p>
+ <section id="room1">
+  <div class="heading"><h2><span>01</span>今年到底過得怎麼樣？</h2><label class="card">卡號（選填）<input id="c1" maxlength="2" inputmode="numeric" aria-label="第一診間卡號"></label></div>
+  <p class="lead"><strong>現場練習</strong>翻翻相簿、行事曆或聊天紀錄，選一件讓你有成就感或很挫折的事。</p>
+  <div class="grid">
+   <label class="long">那天發生了什麼？<small>努力維持住的事，也算一種成就。</small><textarea id="moment" rows="2"></textarea></label>
+   <label class="long">你做了什麼，讓事情有了不同？<small>如果再來一次，哪個做法值得留下？</small><textarea id="response" rows="2"></textarea></label>
+  </div>
+  <p class="extra">回家再想想</p>
+  <div class="grid">
+   <label class="long">今年最有成就感的三件事<small>它們有什麼共同點？哪一件讓你開心最久？</small><textarea id="wins" rows="3"></textarea></label>
+   <label class="long">今年最大的三個挫折<small>當時怎麼應對？事後才發現漏看了什麼？</small><textarea id="setbacks" rows="3"></textarea></label>
+   <label>今年最有智慧的決定<textarea id="choice" rows="1"></textarea></label>
+   <label>今年學到最大的教訓<textarea id="lesson" rows="1"></textarea></label>
+  </div>
+  <label class="follow">用一句話總結我的 2026 年<textarea id="year" rows="1"></textarea></label>
+ </section>
+ <section id="room2">
+  <div class="heading"><h2><span>02</span>為什麼我每天都這麼累？</h2><label class="card">卡號（選填）<input id="c2" maxlength="2" inputmode="numeric" aria-label="第二診間卡號"></label></div>
+  <label class="lead"><strong>現場練習</strong>哪件常做的事，你正在考慮少做或停下來？<textarea id="drain" rows="1"></textarea></label>
+  <div class="grid">
+   <fieldset><legend>算進準備和恢復，耗費多少時間精力？</legend><div class="row"><label><input name="cost" type="radio" value="低">低</label><label><input name="cost" type="radio" value="中">中</label><label><input name="cost" type="radio" value="高">高</label></div></fieldset>
+   <fieldset><legend>這件事帶給你的幫助或成長有多大？</legend><div class="row"><label><input name="value" type="radio" value="低">低</label><label><input name="value" type="radio" value="中">中</label><label><input name="value" type="radio" value="高">高</label></div></fieldset>
+  </div>
+  <fieldset><legend>兩邊都想過之後，你打算怎麼做？</legend><div class="row"><label><input type="radio" name="plan" value="繼續做">繼續做</label><label><input type="radio" name="plan" value="少做一點">少做一點</label><label><input type="radio" name="plan" value="試停一次">試停一次</label><label><input type="radio" name="plan" value="先觀察">先觀察</label></div></fieldset>
+  <label class="follow">如果要調整，從何時開始、怎麼跟相關的人說？如果暫時照舊，想保留什麼？<textarea id="adjust" rows="2"></textarea></label>
+  <label class="follow"><span class="extra">回家再想想</span>還有哪些事也值得重新考慮？再挑一兩件，比較付出和收穫。<textarea id="other" rows="2"></textarea></label>
+ </section>
+ <footer><span>年度回顧　／　年末斷捨離</span><span>01 / 02</span></footer>
+</div>
+<div class="page">
+ <div class="masthead"><span>酷酷讀書會　／　理想生活實驗室</span><span>2026 → 2027</span></div>
+ <h1>明年，想怎麼過？</h1>
+ <p class="sub">這一面可以直接開始。想想今年的一段對話，或最近特別希望有所改變的一個日常片段。</p>
+ <section id="room3">
+  <div class="heading"><h2><span>03</span>人生好難心好累</h2><label class="card">卡號（選填）<input id="c3" maxlength="2" inputmode="numeric" aria-label="第三診間卡號"></label></div>
+  <p class="lead"><strong>現場練習</strong>從下面兩題挑一題，寫一件你還記得的小事。答案留給自己就好。</p>
+  <div class="grid">
+   <label class="long">哪一刻你特別焦慮？<small>當時最擔心什麼事會發生？</small><textarea id="anxiety" rows="3"></textarea></label>
+   <label class="long">跟誰相處完，你覺得特別輕鬆或疲累？<small>對方做了什麼？那時你最需要什麼？</small><textarea id="contact" rows="3"></textarea></label>
+  </div>
+  <p class="extra">回家再想想</p>
+  <label class="long">今年遇到失敗時，你的反應跟以前有什麼不同？<textarea id="failure" rows="2"></textarea></label>
+  <div class="grid follow">
+   <label class="long">明年想多跟誰來往？<small>很熟的朋友或偶爾遇到的人都可以。想怎麼約？</small><textarea id="friend" rows="2"></textarea></label>
+   <label class="long">哪一段相處讓你想重新劃清界限？<small>下次遇到同樣的事，你想怎麼說？</small><textarea id="boundary" rows="2"></textarea></label>
+  </div>
+ </section>
+ <section id="room4">
+  <div class="heading"><h2><span>04</span>明年真的會比較好嗎？</h2><label class="card">卡號（選填）<input id="c4" maxlength="2" inputmode="numeric" aria-label="第四診間卡號"></label></div>
+  <label class="lead"><strong>現場練習</strong>如果明年只能改變一件事，你希望日子哪裡不一樣？<textarea id="wish" rows="2"></textarea></label>
+  <label class="long">這一週，哪一天、什麼時候，你願意先做哪個小動作？<small>例如，星期三吃完晚餐，傳訊息約老朋友散步。</small><textarea id="step" rows="2"></textarea></label>
+  <div class="grid follow">
+   <label>送給 2027 年的代表詞<input id="word" type="text"></label>
+   <label>90 天後，想在哪一天回來看看？<input id="check" type="text" placeholder="月／日"></label>
+  </div>
+  <label class="long follow"><span class="extra">90 天後再寫</span>試過之後，你看見了什麼變化？想繼續、調整，還是先停下來？<textarea id="result" rows="3"></textarea></label>
+ </section>
+ <footer><span>情緒與關係　／　我的生活實驗</span><span>02 / 02</span></footer>
+</div>
+</main>
+<div class="actions">
+ <button id="download" type="button">下載我的回答（文字檔）</button>
+ <button id="clear" class="alt" type="button">清除這份回答</button>
+ <p id="message" role="status"></p>
+ <a href="index.html">← 回到人生答案之書</a>
+</div>
+<script>
+const el=id=>document.getElementById(id), fields=[...document.querySelectorAll("textarea,input")];
+const key="cool.2026.worksheet.v1", message=el('message');
+const values=()=>Object.fromEntries(fields.filter(f=>f.type!=='radio'||f.checked).map(f=>[f.id||f.name,f.value]));
+function save(){
+ try{sessionStorage.setItem(key,JSON.stringify(values()))}
+ catch{el("privacy").textContent="這個瀏覽器無法暫存。離開前請在頁尾下載回答。列印一律是空白學習單。"}
+}
+let saved={};
+try{saved=JSON.parse(sessionStorage.getItem(key)||"{}")||{}}catch{}
+for(const f of fields){
+ if(f.type==="radio") f.checked=saved[f.name]===f.value;
+ else if(typeof saved[f.id]==="string")f.value=saved[f.id];
+ if(f.tagName==="TEXTAREA"||f.type==="text"&&!f.id.match(/^c\d$/)){
+  const rule=document.createElement("span");rule.className="printline";rule.setAttribute("aria-hidden","true");f.after(rule);
+ }
+ f.addEventListener("input",()=>{message.textContent="";save()});
+}
+const query=new URLSearchParams(location.search), room=query.get("room"),card=query.get("card");
+if(/^[1-4]$/.test(room)){
+ const field=el("c"+room);
+ if(/^\d{1,2}$/.test(card)&&Number(card)>0&&Number(card)<=60&&!field.value){field.value=card.padStart(2,"0");save()}
+ if(!location.hash)requestAnimationFrame(()=>el("room"+room).scrollIntoView());
+}
+el("print").onclick=()=>window.print();
+el("clear").onclick=()=>{
+ if(!confirm("清除這個分頁裡四個診間的回答？清除後無法復原。"))return;
+ for(const f of fields)if(f.type==="radio")f.checked=false;else f.value="";
+ try{sessionStorage.removeItem(key)}catch{}
+ history.replaceState(null,"",location.pathname+location.hash);
+ message.textContent="已清除四個診間的回答。";
+};
+el("download").onclick=()=>{
+ let count=0,lines=["你的 2026 年，夠理想嗎？","酷酷讀書會｜我的年度回顧"];
+ for(const section of document.querySelectorAll("section")){
+  const answers=[];
+  for(const f of section.querySelectorAll("textarea,input")){
+   if(f.type==="radio"&&!f.checked||!f.value.trim())continue;
+   const title=f.type==="radio"?f.closest("fieldset").querySelector("legend").textContent:
+    [...f.closest("label").childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join("").trim();
+   answers.push(title+"\n"+f.value.trim());count++;
+  }
+  if(answers.length)lines.push("",section.querySelector("h2").innerText,...answers);
+ }
+ if(!count){message.textContent="目前還沒填寫，寫下第一個回答後就可以下載。";return}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\uFEFF"+lines.join("\n\n")],{type:"text/plain;charset=utf-8"}));a.download="我的2026年度回顧.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ message.textContent="已請瀏覽器下載文字檔。請在下載項目中確認檔案。";
+};
+</script>
+</body></html>
+
